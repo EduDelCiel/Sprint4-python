@@ -1,0 +1,77 @@
+[
+  {
+    "titulo": "Gol incrível no último minuto! ⚽️",
+    "id": "1",
+    "descricao": "Gol de falta decisivo no clássico contra o maior rival. Que emoção!",
+    "autor": "jogadora10",
+    "link": "https://example.com/video1",
+    "visualizacoes": 12500,
+    "likes": 984,
+    "comentarios": [
+      {
+        "usuario": "futfanatica",
+        "comentario": "Que golaço! Parabéns! 🎉"
+      },
+      {
+        "usuario": "maria_torcedora",
+        "comentario": "Incrível! Você merece todo esse sucesso! 👏"
+      }
+    ],
+    "curtidas": ["3c584bd5-b7a3-48a3-8284-a489df535306"]
+  },
+  {
+    "titulo": "Melhores defesas da temporada 🧤",
+    "id": "2",
+    "descricao": "Compilação das defesas que garantiram nossa classificação!",
+    "autor": "carol_goleira",
+    "link": "https://example.com/video2",
+    "visualizacoes": 8900,
+    "likes": 751,
+    "comentarios": [
+      {
+        "usuario": "torcedora_fiel",
+        "comentario": "Você é uma parede! Incrível! 🙌"
+      },
+      {
+        "usuario_id": "f8edc998-acf8-4d0f-a70d-0b6c921dca40",
+        "comentario": "que legal"
+      }
+    ],
+    "curtidas": ["f8edc998-acf8-4d0f-a70d-0b6c921dca40"]
+  },
+  {
+    "titulo": "Momento emocionante do campeonato 🏆",
+    "id": "3",
+    "descricao": "Editando os lances mais incríveis da temporada! #PaixãoPeloFutebol",
+    "autor": "bia_torcedora",
+    "link": "https://example.com/video3",
+    "visualizacoes": 15600,
+    "likes": 1200,
+    "comentarios": [
+      {
+        "usuario": "julia_futebol",
+        "comentario": "Amo esse vídeo! Futebol feminino é tudo! 💜"
+      },
+      {
+        "usuario": "linda_jogadora",
+        "comentario": "Muito orgulho de fazer parte dessa comunidade! Vamos juntas! 💪"
+      }
+    ]
+  },
+  {
+    "id": "1745121c-ea91-4a9d-8baa-d76fd09532e2",
+    "titulo": "golcaco",
+    "descricao": "gol incrivel",
+    "autor": "duds",
+    "link": "https://qqlcoisa",
+    "visualizacoes": 0,
+    "likes": 0,
+    "curtidas": [],
+    "comentarios": [
+      {
+        "usuario_id": "3c584bd5-b7a3-48a3-8284-a489df535306",
+        "comentario": "ficou muito bom"
+      }
+    ]
+  }
+]

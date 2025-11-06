@@ -1,0 +1,15 @@
+[
+  {
+    "tipo": "curtida",
+    "usuario_id": "3c584bd5-b7a3-48a3-8284-a489df535306",
+    "video_id": "1",
+    "data": "2025-11-05 21:45:11"
+  },
+  {
+    "tipo": "comentario",
+    "usuario_id": "3c584bd5-b7a3-48a3-8284-a489df535306",
+    "video_id": "1745121c-ea91-4a9d-8baa-d76fd09532e2",
+    "comentario": "ficou muito bom",
+    "data": "2025-11-05 21:45:21"
+  }
+]

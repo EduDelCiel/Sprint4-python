@@ -1,0 +1,83 @@
+[
+  {
+    "email": "ana.silva@gmail.com",
+    "id": "1",
+    "senha": "123456",
+    "username": "jogadora10",
+    "nome_real": "Ana Silva",
+    "tipo": "jogadora",
+    "biografia": "Atacante do Flamengo. Apaixonada por futebol desde criança! ⚽️"
+  },
+  {
+    "email": "carolina.oliveira@gmail.com",
+    "id": "2",
+    "senha": "futebol2024",
+    "username": "carol_goleira",
+    "nome_real": "Carolina Oliveira",
+    "tipo": "jogadora",
+    "biografia": "Goleira do Corinthians e da seleção brasileira. Amo fazer defesas difíceis! 🧤"
+  },
+  {
+    "email": "beatriz.santos@gmail.com",
+    "id": "3",
+    "senha": "brasil2024",
+    "username": "bia_torcedora",
+    "nome_real": "Beatriz Santos",
+    "tipo": "torcedora",
+    "biografia": "Torcedora fanática! Não perco um jogo e faço parte da torcida organizada! 🔥"
+  },
+  {
+    "email": "jogadora10@gmail.com",
+    "id": "4",
+    "senha": "senha123",
+    "username": "jogadora10",
+    "nome_real": "Maria Silva",
+    "tipo": "jogadora",
+    "biografia": "Jogadora profissional de futebol ⚽"
+  },
+  {
+    "email": "carol_goleira@gmail.com",
+    "id": "5",
+    "senha": "senha123",
+    "username": "carol_goleira",
+    "nome_real": "Carolina Santos",
+    "tipo": "jogadora",
+    "biografia": "Goleira apaixonada pelo esporte 🧤"
+  },
+  {
+    "email": "bia_torcedora@gmail.com",
+    "id": "6",
+    "senha": "senha123",
+    "username": "bia_torcedora",
+    "nome_real": "Beatriz Oliveira",
+    "tipo": "torcedora",
+    "biografia": "Torcedora fanática do futebol feminino! 💜"
+  },
+  {
+    "id": "eea8dbf3-b7e9-43e0-8757-dc3d32fc509d",
+    "email": "henrique@gmail.com",
+    "senha": "rick123",
+    "username": "rick",
+    "nome_real": "Henrique castro",
+    "tipo": "jogadora",
+    "biografia": "adoro assistir jogo"
+  },
+  {
+    "id": "3c584bd5-b7a3-48a3-8284-a489df535306",
+    "email": "dudu@gmail.com",
+    "senha": "dudu123",
+    "username": "duds",
+    "nome_real": "Eduardo Duran",
+    "tipo": "torcedora",
+    "biografia": "adoro futzin"
+  },
+  {
+    "id": "9d3e05db-72b3-42dc-bee6-2fc095f6d6e4",
+    "email": "admin@futebolfeminino.com",
+    "senha": "admin123",
+    "username": "admin_sistema",
+    "nome_real": "Administrador do Sistema",
+    "tipo": "admin",
+    "biografia": "Administrador da Rede Social de Futebol Feminino 🔧"
+  }
+]
